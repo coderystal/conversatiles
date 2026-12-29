@@ -264,6 +264,51 @@
             document.getElementById("numcards").innerHTML = numqs + " cards"
             resetDeck()
         }
+        
+        function searchText(text) {
+            deckDict.Intensity[6] = true
+            let wordSet = new Set(text.toLowerCase().split(/[,;\n\s\(\)\"?]+/))
+            let commonWords = ["", "is", "and", "or", "the", "to", "a", "about", "for", "so", "of", "all", "be", 
+                        "has", "on", "in", "at", "under",
+                        "up", "out", "go", "goes", "here", "here's", 
+                        "that", "that's", "this", 
+                        "i", "i've", "i'm", "i'd", "me", "my", "you", "you'll", "your", "you're", "it", "its", "it's",
+                        "who", "what", "when", "where", "why", "how", 
+                        "can", "think", "only", "might", "been", "don't", "want", "like",
+                        "ah", "oh", "baby", "babe", "boy", "girl", "yeah", "uh", "said", "no"
+                    ]
+
+            let wordsToSearch = [...wordSet].filter((word) => !(commonWords.includes(word)))
+            console.log(wordsToSearch)
+
+            let wordsNotFound = []
+            let wordsFound = {}
+            wordsToSearch.forEach((word) => {
+                popup(); popupAdvanced();
+                deckDict.limit = null
+                deckDict.Keyword = word
+                updateFormWithDeckDict()
+                submitcustomdeck()
+                if (subdeckIndexes.length == 0)
+                    wordsNotFound.push(word)
+                else
+                    wordsFound[word] = subdeckIndexes.length
+            })
+            console.log("words found with nums:", wordsFound)
+            console.log("words found:", Object.keys(wordsFound).join(" "))
+            console.log("words not found:", wordsNotFound)
+        }
+
+        function getQuestionsByKeyword(keyword) {
+            deckDict.Intensity[6] = true
+            
+            popup(); popupAdvanced();
+            deckDict.limit = null
+            deckDict.Keyword = keyword
+            updateFormWithDeckDict()
+            submitcustomdeck()
+            subdeckIndexes.forEach((index, i) => console.log(i, index, keyword, "-", completequestions[index][0]))
+        }
     </script>
 </div>
 
