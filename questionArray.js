@@ -591,7 +591,7 @@ let completequestions = [
 ["In one word, how would you describe your childhood?", "identity", false,"toastmasters", false,"",3],
 ["What celebrities do you admire?", "people", false,"toastmasters", false,"",2],
 ["What is the number one motivator in your life right now?", "goals", false,"toastmasters", false,"",5],
-["What music do you listen to to lift your spirits when you're feeling down?", "likes", false,"toastmasters", false,"",4],
+["What music do you listen to to lift your spirits?", "likes", false,"toastmasters", false,"",4],
 ["If I gave you $1000 and told you that you had to spend it today, what would you buy?", "fantasy", false,"toastmasters", false,"",3],
 ["What was the last thing that made you laugh out loud?", "experience", false,"toastmasters", false,"",3],
 ["What is your biggest pet peeve?", "dislikes", false,"toastmasters", false,"",2],
@@ -1032,7 +1032,17 @@ let completequestions = [
 ["What has never really changed?", "worldview", true,"coderystal", true,"perhaps it seemed like it might have, many times, but always ended up the same // 20261025 troubled",4],
 ["What's something you asked for recently?", "experience", false,"coderystal", true,"202610 create opportunities for gratitude by asking for something you probably won't get - maybe you'll get it",2],
 ["What's something you're glad you asked for?", "experience", false,"coderystal", true,"",3],
-["What are you doing about it?", "goals", true,"coderystal", true,"",4]
+["What are you doing about it?", "goals", true,"coderystal", true,"",4],
+["What holidays do you celebrate?", "experience", false,"coderystal", true,"",2],
+["When was the last time you deleted a contact?", "people", false,"coderystal", true,"20261229 - no-contact? cleaned out your contacts? compared to blocked? anything can happen?",4],
+["Are you warmed up?", "goals", true,"coderystal", true,"20261229 - how do you keep warm? how do you gear up?",1],
+["When was the last time you played in the snow?", "experience", false,"coderystal", true,"",2],
+["Do you have any Christmas traditions?", "experience", false,"coderystal", true,"20261229 - how do you feel about Christmas?",3],
+["Are you waiting on any packages to be delivered?", "likes", false,"coderystal", true,"20261229 - anticipation or impatience? excitement? is it late? do you even know what packages you're expecting?",2],
+["What's the most thoughtful gift you remember receiving?", "experience", false,"coderystal", true,"20261229 - I love my go-tos, especially when there's an expected occasion, but I strive to prepare gifts that have many layers of relevance and thoughtfulness, plus a personal touch, and something on theme. noticed things friends reposted, artists mentioned, trying to identify specific changing points in life, and something super personal to the friendship in its own content. plus a letter. and packaging.",4],
+["When was the last time someone surprised you with a gift?", "people", false,"coderystal", true,"20261229 - something extra or special, rather than expected or reciprocal or pressured",4],
+["When's the last time you woke up with a new idea?", "fantasy", false,"coderystal", true,"",2],
+["How often do you write things down with pen and paper?", "tendencies", false,"coderystal", true,"20261229 - journals, doodles, challenges, organizing thoughts",2]
 ]
 
 let totalnum = completequestions.length
